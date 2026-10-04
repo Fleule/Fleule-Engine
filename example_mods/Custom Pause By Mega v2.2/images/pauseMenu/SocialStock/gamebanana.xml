@@ -1,0 +1,11 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<TextureAtlas imagePath="gamebanana.png">
+	<!-- Created with Adobe Animate version 24.0.0.305 -->
+	<!-- http://www.adobe.com/products/animate.html -->
+	<SubTexture name="gamebanana0000" x="50" y="50" width="122" height="135" frameX="0" frameY="0" frameWidth="123" frameHeight="136" rotated="false"/>
+	<SubTexture name="gamebanana0001" x="50" y="50" width="122" height="135" frameX="0" frameY="0" frameWidth="123" frameHeight="136" rotated="false"/>
+	<SubTexture name="gamebanana0002" x="222" y="50" width="122" height="135" frameX="0" frameY="-1" frameWidth="123" frameHeight="136" rotated="false"/>
+	<SubTexture name="gamebanana0003" x="222" y="50" width="122" height="135" frameX="0" frameY="-1" frameWidth="123" frameHeight="136" rotated="false"/>
+	<SubTexture name="gamebanana0004" x="50" y="235" width="122" height="134" frameX="-1" frameY="-1" frameWidth="123" frameHeight="136" rotated="false"/>
+	<SubTexture name="gamebanana0005" x="50" y="235" width="122" height="134" frameX="-1" frameY="-1" frameWidth="123" frameHeight="136" rotated="false"/>
+</TextureAtlas>

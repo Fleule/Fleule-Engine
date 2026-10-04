@@ -1,0 +1,17 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<TextureAtlas imagePath="Difficulty.png">
+	<!-- Created with Adobe Animate version 24.0.0.305 -->
+	<!-- http://www.adobe.com/products/animate.html -->
+	<SubTexture name="Difficulty Select0000" x="50" y="50" width="547" height="117"/>
+	<SubTexture name="Difficulty Select0001" x="50" y="50" width="547" height="117"/>
+	<SubTexture name="Difficulty Select0002" x="647" y="50" width="547" height="117"/>
+	<SubTexture name="Difficulty Select0003" x="647" y="50" width="547" height="117"/>
+	<SubTexture name="Difficulty Select0004" x="1244" y="50" width="547" height="117"/>
+	<SubTexture name="Difficulty Select0005" x="1244" y="50" width="547" height="117"/>
+	<SubTexture name="Difficulty Unselect0000" x="50" y="217" width="546" height="117"/>
+	<SubTexture name="Difficulty Unselect0001" x="50" y="217" width="546" height="117"/>
+	<SubTexture name="Difficulty Unselect0002" x="646" y="217" width="546" height="117"/>
+	<SubTexture name="Difficulty Unselect0003" x="646" y="217" width="546" height="117"/>
+	<SubTexture name="Difficulty Unselect0004" x="1242" y="217" width="546" height="117"/>
+	<SubTexture name="Difficulty Unselect0005" x="1242" y="217" width="546" height="117"/>
+</TextureAtlas>

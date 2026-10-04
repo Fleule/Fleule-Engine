@@ -1,0 +1,11 @@
+{
+	"name": "Custom Pause",
+	"description": "A simple pause for Psych Engine 1.0.4, created in just a few days.
+
+[Creator: Mega]",
+	"restart":false,
+	"runsGlobally": true,
+	"color": [170, 0, 255],
+	"discordRPC": "863222024192262205",
+	"iconFramerate": 10
+}

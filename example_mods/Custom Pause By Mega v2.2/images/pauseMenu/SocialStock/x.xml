@@ -1,0 +1,11 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<TextureAtlas imagePath="x.png">
+	<!-- Created with Adobe Animate version 24.0.0.305 -->
+	<!-- http://www.adobe.com/products/animate.html -->
+	<SubTexture name="x0000" x="50" y="50" width="118" height="121"/>
+	<SubTexture name="x0001" x="50" y="50" width="118" height="121"/>
+	<SubTexture name="x0002" x="218" y="50" width="118" height="121"/>
+	<SubTexture name="x0003" x="218" y="50" width="118" height="121"/>
+	<SubTexture name="x0004" x="50" y="221" width="118" height="121"/>
+	<SubTexture name="x0005" x="50" y="221" width="118" height="121"/>
+</TextureAtlas>

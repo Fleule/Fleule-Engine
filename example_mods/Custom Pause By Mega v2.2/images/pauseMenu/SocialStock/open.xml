@@ -1,0 +1,11 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<TextureAtlas imagePath="open.png">
+	<!-- Created with Adobe Animate version 24.0.0.305 -->
+	<!-- http://www.adobe.com/products/animate.html -->
+	<SubTexture name="open0000" x="50" y="50" width="47" height="92"/>
+	<SubTexture name="open0001" x="50" y="50" width="47" height="92"/>
+	<SubTexture name="open0002" x="147" y="50" width="45" height="91" frameX="-1" frameY="-1" frameWidth="47" frameHeight="92" rotated="false"/>
+	<SubTexture name="open0003" x="147" y="50" width="45" height="91" frameX="-1" frameY="-1" frameWidth="47" frameHeight="92" rotated="false"/>
+	<SubTexture name="open0004" x="242" y="50" width="45" height="91" frameX="-1" frameY="-1" frameWidth="47" frameHeight="92" rotated="false"/>
+	<SubTexture name="open0005" x="242" y="50" width="45" height="91" frameX="-1" frameY="-1" frameWidth="47" frameHeight="92" rotated="false"/>
+</TextureAtlas>
