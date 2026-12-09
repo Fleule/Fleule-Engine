@@ -38,6 +38,10 @@ class CreditsState extends MusicBeatState
 		#end
 
 		var defaultList:Array<Array<String>> = [ //Name - Icon name - Description - Link - BG Color
+			["Fleule Engine Team"],
+			["Fleule",				"fleule",			"Founder and Owner of Fleule Engine",						"https://gamebanana.com/members/4637153",	"00FFFF"],
+			["Special Credits"],
+			["Mega2736",			"face",				"Originally Owner of the Custom Pause Menu",				"https://gamebanana.com/members/3806066",	"FFFFFF"],
 			["Psych Engine Team"],
 			["Shadow Mario",		"shadowmario",		"Main Programmer and Head of Psych Engine",					"https://ko-fi.com/shadowmario",	"444444"],
 			["Riveren",				"riveren",			"Main Artist/Animator of Psych Engine",						"https://x.com/riverennn",			"14967B"],
