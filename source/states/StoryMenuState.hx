@@ -457,7 +457,11 @@ class StoryMenuState extends MusicBeatState
 
 	function weekIsLocked(name:String):Bool {
 		var leWeek:WeekData = WeekData.weeksLoaded.get(name);
-		return (!leWeek.startUnlocked && leWeek.weekBefore.length > 0 && (!weekCompleted.exists(leWeek.weekBefore) || !weekCompleted.get(leWeek.weekBefore)));
+		if (leWeek == null) return true;
+
+		// Some custom week files may omit the prerequisite field.
+		var weekBefore:String = leWeek.weekBefore;
+		return (!leWeek.startUnlocked && weekBefore != null && weekBefore.length > 0 && (!weekCompleted.exists(weekBefore) || !weekCompleted.get(weekBefore)));
 	}
 
 	function updateText()
