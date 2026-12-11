@@ -17,6 +17,9 @@ import backend.Achievements;
 #if sys
 import sys.*;
 import sys.io.*;
+#elseif html5
+import backend.HTML5File as File;
+import backend.HTML5FileSystem as FileSystem;
 #end
 
 import backend.Paths;
