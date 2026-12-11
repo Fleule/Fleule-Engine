@@ -283,7 +283,7 @@ class Paths
 	inline static public function getTextFromFile(key:String, ?ignoreMods:Bool = false):String
 	{
 		var path:String = getPath(key, TEXT, !ignoreMods);
-		#if sys
+		#if (sys && !html5)
 		return (FileSystem.exists(path)) ? File.getContent(path) : null;
 		#else
 		return (OpenFlAssets.exists(path, TEXT)) ? Assets.getText(path) : null;
@@ -428,7 +428,7 @@ class Paths
 		//trace('precaching sound: $file');
 		if(!currentTrackedSounds.exists(file))
 		{
-			#if sys
+			#if (sys && !html5)
 			if(FileSystem.exists(file))
 				currentTrackedSounds.set(file, Sound.fromFile(file));
 			#else
@@ -500,13 +500,21 @@ class Paths
 		if(spriteJson != null)
 		{
 			changedAtlasJson = true;
+			#if (sys && !html5)
 			spriteJson = File.getContent(spriteJson);
+			#else
+			spriteJson = getTextFromFile(spriteJson);
+			#end
 		}
 
 		if(animationJson != null) 
 		{
 			changedAnimJson = true;
+			#if (sys && !html5)
 			animationJson = File.getContent(animationJson);
+			#else
+			animationJson = getTextFromFile(animationJson);
+			#end
 		}
 
 		// is folder or image path
