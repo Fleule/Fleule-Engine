@@ -649,7 +649,8 @@ class LoadingState extends MusicBeatState
 			var nam:String = folder.trim();
 			if(nam.endsWith('/'))
 			{
-				#if (sys && !html5)
+				// On desktop this scans the filesystem; on HTML5 the FileSystem
+				// compatibility layer enumerates only assets embedded in the build.
 				for (subfolder in Mods.directoriesWithFile(Paths.getSharedPath(), '$prefix/$nam'))
 				{
 					for (file in FileSystem.readDirectory(subfolder))
@@ -661,7 +662,6 @@ class LoadingState extends MusicBeatState
 						}
 					}
 				}
-				#end
 
 				//trace('Folder detected! ' + folder);
 			}
