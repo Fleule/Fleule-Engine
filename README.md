@@ -1,31 +1,31 @@
-![PsychionalEngineLogo](docs/img/PsychEngineLogoTweak.png)
+![FleuleEngineLogo](docs/img/FleuleEngineLogo.png)
 
+Welcome to Fleule Engine! This Engine is a [Psych Engine 1.0.4 Fork](https://github.com/ShadowMario/FNF-PsychEngine/releases/tag/1.0.4) and with stuff I wanna have in Psych Engine, but do it on myself now, as you can see here.
+
+### A very big Disclaimer!: This Engine isn't fully finished yet
+
+If you wanna see the change log you can go either to [here](https://github.com/Fleule/Fleule-Engine/releases) or visit the [Official Website](https://fleule-engine.netlify.app)
+
+
+So yeah...
+## Have Fun!
+
+# Psych Engine Stuff
 Engine originally used on [Mind Games Mod](https://gamebanana.com/mods/301107), intended to be a fix for the vanilla version's many issues while keeping the casual play aspect of it. Also aiming to be an easier alternative to newbie coders.
 
 ## Installation:
 
 Refer to [the Build Instructions](/docs/BUILDING.md)
 
-## Customization:
-
-If you wish to disable things like *Lua Scripts* or *Video Cutscenes*, you can refer to the `Project.xml` file.
-
-Inside `Project.xml`, you will find several variables to customize Psych Engine to your liking.
-
-To start you off, disabling *Video Cutscenes* should be simple, simply delete the line `"VIDEOS_ALLOWED"` or comment it out by wrapping the line in XML-like comments, like this: `<!-- YOUR_LINE_HERE -->`
-
-Same goes for *Lua Scripts*, comment out or delete the line with `LUA_ALLOWED`, this and other customization options are all available within the `Project.xml` file.
-
-## Softcoding (.lua/.hx)
-For this you can head over to [the wiki](https://shadowmario.github.io/psychengine.lua)
-
-There you can learn how to use the 212 PlayState funcions in your mod!
-
-## Credits:
+# Credits:
+* Fleule - Founder of Fleule Engine
+## Special Thanks:
+### Used Assest and Other Stuff:
+* Mega2736 - Owner of "Psych Engine Custom Pause"
+* ChatGPT - Helped me and rewritted just small parts of the Code
+### Psych Engine Team:
 * Shadow Mario - Main Programmer and Head of Psych Engine.
 * Riveren - Main Artist/Animator of Psych Engine.
-
-### Special Thanks
 * bbpanzu - Ex-Team Member (Programmer).
 * crowplexus - HScript Iris, Input System v3, and Other PRs.
 * Kamizeta - Creator of Pessy, Psych Engine's mascot.

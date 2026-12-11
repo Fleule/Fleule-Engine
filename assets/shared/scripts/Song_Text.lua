@@ -1,6 +1,6 @@
 function onCreate()
     -- Create Watermark
-    makeLuaText('watermark', songName .. " - Fleule Engine v0.1.1-pre1", 0, 4.4, 690.5);
+    makeLuaText('watermark', songName .. " - Fleule Engine v0.1.1-pre2", 0, 4.4, 690.5);
     setTextSize('watermark', 17);
     addLuaText('watermark');
 
