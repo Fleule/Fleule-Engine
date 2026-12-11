@@ -68,6 +68,10 @@ class WeekData {
 			if(Reflect.fields(this).contains(field)) // Reflect.hasField() won't fucking work :/
 				Reflect.setProperty(this, field, Reflect.getProperty(weekFile, field));
 
+		// Some week JSON files omit weekBefore or explicitly set it to null.
+		// Treat that as an empty prerequisite so Story Mode and Freeplay work on HTML5 too.
+		if (weekBefore == null) weekBefore = '';
+
 		this.fileName = fileName;
 	}
 
