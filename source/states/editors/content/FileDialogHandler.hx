@@ -6,7 +6,10 @@ import openfl.events.IOErrorEvent;
 import flash.net.FileFilter;
 
 import haxe.Exception;
+#if (sys && !html5)
 import sys.io.File;
+#end
+import haxe.io.Path;
 import lime.ui.*;
 
 import flixel.FlxBasic;
@@ -103,7 +106,11 @@ class FileDialogHandler extends FlxBasic
 	{
 		@:privateAccess
 		this.path = _fileRef.__path;
+		#if (sys && !html5)
 		this.data = File.getContent(this.path);
+		#else
+		this.data = (_fileRef.data != null) ? _fileRef.data.toString() : null;
+		#end
 		this.completed = true;
 		trace('Loaded file from: $path');
 
