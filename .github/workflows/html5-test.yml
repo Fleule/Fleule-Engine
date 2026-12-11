@@ -48,3 +48,4 @@ jobs:
           name: Fleule-Engine-HTML5-test
           path: export/release/html5/bin
           if-no-files-found: error
+          retention-days: 1
