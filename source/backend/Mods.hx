@@ -94,17 +94,29 @@ class Mods
 	inline public static function directoriesWithFile(path:String, fileToFind:String, mods:Bool = true)
 	{
 		var foldersToCheck:Array<String> = [];
-		//Main folder
+		// Main and week assets. Browsers can check embedded assets, but cannot
+		// enumerate arbitrary directories like a desktop filesystem.
+		#if (sys && !html5)
 		if(FileSystem.exists(path + fileToFind))
 			foldersToCheck.push(path + fileToFind);
 
-		// Week folder
 		if(Paths.currentLevel != null && Paths.currentLevel != path)
 		{
 			var pth:String = Paths.getFolderPath(fileToFind, Paths.currentLevel);
 			if(!foldersToCheck.contains(pth) && FileSystem.exists(pth))
 				foldersToCheck.push(pth);
 		}
+		#else
+		if(Assets.exists(path + fileToFind))
+			foldersToCheck.push(path + fileToFind);
+
+		if(Paths.currentLevel != null && Paths.currentLevel != path)
+		{
+			var pth:String = Paths.getFolderPath(fileToFind, Paths.currentLevel);
+			if(!foldersToCheck.contains(pth) && Assets.exists(pth))
+				foldersToCheck.push(pth);
+		}
+		#end
 
 		#if MODS_ALLOWED
 		if(mods)
