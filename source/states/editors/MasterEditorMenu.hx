@@ -14,6 +14,7 @@ class MasterEditorMenu extends MusicBeatState
 		'Character Editor',
 		'Stage Editor',
 		'Week Editor',
+		'ModChart Editor',
 		'Menu Character Editor',
 		'Dialogue Editor',
 		'Dialogue Portrait Editor',
@@ -113,6 +114,8 @@ class MasterEditorMenu extends MusicBeatState
 					LoadingState.loadAndSwitchState(new StageEditorState());
 				case 'Week Editor':
 					MusicBeatState.switchState(new WeekEditorState());
+				case 'ModChart Editor':
+					MusicBeatState.switchState(new ModChartEditorState());
 				case 'Menu Character Editor':
 					MusicBeatState.switchState(new MenuCharacterEditorState());
 				case 'Dialogue Editor':

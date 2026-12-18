@@ -11,6 +11,7 @@ import openfl.display.BitmapData;
 import flixel.FlxBasic;
 import flixel.FlxObject;
 import flixel.FlxState;
+import backend.ModchartEditorDetector;
 
 #if (!flash && sys)
 import flixel.addons.display.FlxRuntimeShader;
@@ -67,7 +68,25 @@ class FunkinLua {
 		//LuaL.dostring(lua, CLENSE);
 
 		this.scriptName = scriptName.trim();
-		var game:PlayState = PlayState.instance;
+
+// Modchart Editor compatibility
+var scriptIsString:Bool = !FileSystem.exists(this.scriptName);
+var compatSource:String = null;
+
+if(!scriptIsString)
+{
+    try
+        compatSource = sys.io.File.getContent(this.scriptName)
+    catch(e:Dynamic)
+        compatSource = null;
+}
+
+var compatVersion:String = ModchartEditorDetector.versionOverrideFor(
+    compatSource,
+    ClientPrefs.data.modchartEditorCompat
+);
+
+var game:PlayState = PlayState.instance;
 		if(game != null) game.luaArray.push(this);
 
 		var myFolder:Array<String> = this.scriptName.split('/');
@@ -84,7 +103,12 @@ class FunkinLua {
 		set('Function_Continue', LuaUtils.Function_Continue);
 		set('luaDebugMode', false);
 		set('luaDeprecatedWarnings', true);
-		set('version', MainMenuState.psychEngineVersion.trim());
+		set('version', compatVersion != null
+    ? compatVersion
+    : MainMenuState.psychEngineVersion.trim());
+
+if(compatVersion != null)
+    trace('Modchart Editor compatibility: exposing Psych $compatVersion to $scriptName');
 		set('modFolder', this.modFolder);
 
 		// Song/Week shit

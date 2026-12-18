@@ -26,6 +26,8 @@ typedef SwagSong =
 	@:optional var gameOverLoop:String;
 	@:optional var gameOverEnd:String;
 	
+	@:optional var modchartEditorMemory:Dynamic;
+
 	@:optional var disableNoteRGB:Bool;
 
 	@:optional var arrowSkin:String;
